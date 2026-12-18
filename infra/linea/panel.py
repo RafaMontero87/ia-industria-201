@@ -49,3 +49,4 @@ if ultimo["temperatura_c"] > UMBRAL_TEMPERATURA:
 else:
     st.success(f"Dentro del margen ({UMBRAL_TEMPERATURA:.0f} °C). Lecturas fuera en esta ventana: {len(fuera)}.")
 st.line_chart(df.set_index("ts")[["temperatura_c", "vibracion_mm_s"]])
+
